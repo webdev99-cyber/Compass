@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Compass",
+    "slug": "compass",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.webdev99cyber.compass"
+    },
+    "android": {
+      "package": "com.webdev99cyber.compass"
+    }
+  }
+}
